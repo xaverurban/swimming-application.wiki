@@ -1,4 +1,5 @@
-#Instructions
+# Instructions
+
 To add a swimmer to the app, you will need to select option 1) in the main menu.
 
 ![image](https://user-images.githubusercontent.com/94607616/235309562-125e2f97-073a-4ee5-8589-838f8a43e40d.png)
